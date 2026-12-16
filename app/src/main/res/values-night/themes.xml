@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Podkhod" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#141B16</item>
+        <item name="android:colorAccent">#A5D7BB</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
