@@ -21,7 +21,7 @@ adb shell am start -n ru.nsu.podkhod/.MainActivity
 .\gradlew.bat :app:connectedDebugAndroidTest
 ```
 
-Вторая команда запускает инструментальные проверки Room и Compose на подключённом устройстве или эмуляторе. Схема базы хранится в `app/schemas/`. Требования и результаты проверки описаны в [техническом задании](TECHNICAL_SPEC.md) и [протоколе приёмки](docs/ACCEPTANCE.md).
+Вторая команда запускает инструментальные проверки Room и Compose на подключённом устройстве или эмуляторе. Схема базы хранится в `app/schemas/`.
 
 ## Возможности MVP
 
@@ -77,8 +77,6 @@ adb shell am start -n ru.nsu.podkhod/.MainActivity
 podkhod/
 ├── README.md
 ├── VISION.md
-├── TECHNICAL_SPEC.md
-├── docs/             # материалы проекта
 ├── gradle/           # Gradle Wrapper
 └── app/              # приложение, схема Room и тесты
 ```
